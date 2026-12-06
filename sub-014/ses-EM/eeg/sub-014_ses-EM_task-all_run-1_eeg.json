@@ -1,0 +1,19 @@
+{
+  "TaskName": "Five benchmark tasks (continuous recording)",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 128.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 2166.9921875,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 34,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Continuous EEG recorded with each of the three systems in healthy adults performing five benchmark tasks: alpha power variations with open/closed eyes (Berger effect), steady-state visual evoked potential (SSVEP) to a flashing red square, N200 and P300 during active listening, N170 during face recognition, and mismatch negativity (MMN) during passive listening (Evaluating portable EEG, PeerJ 2025, abstract)."
+}

@@ -1,0 +1,41 @@
+# (In review) Evaluating portable EEG: A comparison between two wireless systems (EPOC Flex and LiveAmp) and the wired BrainAmp system
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: (In review) Evaluating portable EEG: A comparison between two wireless systems (EPOC Flex and LiveAmp) and the wired BrainAmp system. This deposit contains 19 participant(s); 3 session label(s); 57 EEG recording(s); task(s): all. Source record: https://zenodo.org/records/15698441.
+This dataset contains EEG data from a study investigating the performance of two portable EEG systems (i.e., the EMOTIV EPOC Flex and the BrainProducts LiveAmp) to a lab-based system (i.e., the BrainProducts BrainAmp). The study employed a within-subjects design, divided into three sessions, each featuring a different EEG system. Participants completed all sessions, which included five tasks administered in the same order. The sessions were counterbalanced. The task order was as follows: 1) Steady State Visual Evoked Potential (SSVEP), 2) active auditory oddball, 3) passive auditory oddball, 4) face perception, and 5) resting state. This deposit contains the raw EEG data, the output data obtained after processing the EEG files and the scripts used for statistical analyses.
+
+This BIDS dataset contains 57 recordings (38 BrainVision, 19 EDF) from 19 subject labels, 34.9 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Epinat-Duclos, Justine. "(In review) Evaluating portable EEG: A comparison between two wireless systems (EPOC Flex and LiveAmp) and the wired BrainAmp system". https://zenodo.org/records/15698441. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: (In review) Evaluating portable EEG: A comparison between two wireless systems (EPOC Flex and LiveAmp) and the wired BrainAmp system, https://doi.org/10.5281/zenodo.15698441 (CC-BY-4.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.7717/peerj.20416
+
+## What was converted
+- Every EEG/physiological recording in BrainVision, EDF format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 19 subject labels result, and 857 upstream recording file(s) that the upstream documentation does not assign to a participant or that are not recordings of the study were not converted.
+
+- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 38 of the 38 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 250.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: All participants provided written informed consent, and the study was approved by the University of Lyon ethics committee (CER-UdL n° 2023-06-15-003).
+
+## At a glance
+
+- 19 participant(s); 3 session(s); 57 EEG recording(s); task(s): all; device (sidecar): Brain Products; sampling 250.0 Hz (conversion is signal-identical; details in Conversion above).
