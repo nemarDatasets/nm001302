@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "(In review) Evaluating portable EEG: A comparison between two wireless systems (EPOC Flex and LiveAmp) and the wired BrainAmp system",
+  "description": "Raw scalp EEG from a within-subject comparison of three systems: the wired BrainProducts BrainAmp and the wireless EMOTIV EPOC Flex and BrainProducts LiveAmp. Nineteen participants each completed three sessions, one per system. Each session was a single continuous recording of five tasks in fixed order: SSVEP, active auditory oddball, passive auditory oddball, face perception and resting state. The dataset supports evaluating the quality of portable EEG against a laboratory-grade system.",
+  "methods_description": "Each participant was recorded in three sessions, one per EEG system (BrainAmp, EPOC Flex, LiveAmp), with 32 EEG channels per system. Sampling rates were 250 or 500 Hz for BrainAmp, 500 Hz for LiveAmp and 128 Hz for EPOC Flex. In each session the five tasks were performed in a fixed order within one continuous recording. Markers were stored in BrainVision marker files or EDF annotations. All participants gave written informed consent.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Epinat-Duclos, Justine": {
       "orcid": "0000-0001-8046-083X",
@@ -18,6 +23,32 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "portable EEG"
+    },
+    {
+      "term": "wireless EEG"
+    },
+    {
+      "term": "SSVEP"
+    },
+    {
+      "term": "auditory oddball"
+    },
+    {
+      "term": "face perception"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.15698441",
@@ -40,14 +71,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "(In review) Evaluating portable EEG: A comparison between two wireless systems (EPOC Flex and LiveAmp) and the wired BrainAmp system",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "4.66 GB (97 files)"
   ],
@@ -62,30 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "This dataset contains EEG recordings from 19 participants comparing two portable wireless systems (EMOTIV EPOC Flex and BrainProducts LiveAmp) with a lab-based wired system (BrainProducts BrainAmp). Using a within-subjects, counterbalanced three-session design, participants completed five tasks: SSVEP, active and passive auditory oddball, face perception, and resting state. The data support evaluation of the signal quality and suitability of portable EEG for research.",
-  "methods_description": "Within-subjects design with three counterbalanced sessions, each using a different EEG system (EPOC Flex, LiveAmp, BrainAmp). Each session included five tasks in fixed order: SSVEP, active auditory oddball, passive auditory oddball, face perception, and resting state.",
-  "keywords": [
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "portable EEG"
-    },
-    {
-      "term": "wireless EEG"
-    },
-    {
-      "term": "SSVEP"
-    },
-    {
-      "term": "auditory oddball"
-    },
-    {
-      "term": "EEG system comparison"
-    }
-  ],
-  "source_hash": "3365afd8ded1fcd9952490ba7f1bf33cbab81ef8f69a2cbe9bae0ea2891230d7"
+  "source_hash": "a6ce340eb623b88e31c8fcc1b30843a1ae0682cd9b21d95d51b140d468ad1973"
 }
