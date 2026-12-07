@@ -31,5 +31,5 @@ F4	EEG	uV	0.0	64.0	ElectroEncephaloGram	128	good	n/a
 F8	EEG	uV	0.0	64.0	ElectroEncephaloGram	128	good	n/a
 F10	EEG	uV	0.0	64.0	ElectroEncephaloGram	128	good	n/a
 Fp2	EEG	uV	0.0	64.0	ElectroEncephaloGram	128	good	n/a
-MarkerValueInt	EEG	n/a	0.0	64.0	ElectroEncephaloGram	128	good	n/a
-MARKER_HARDWARE	EEG	n/a	0.0	64.0	ElectroEncephaloGram	128	good	n/a
+MarkerValueInt	TRIG	n/a	0.0	64.0	EMOTIV marker channel	128	good	n/a
+MARKER_HARDWARE	TRIG	n/a	0.0	64.0	EMOTIV marker channel	128	good	n/a

@@ -1,3 +1,10 @@
+1.0.2 2026-12-07
+  - README rewritten: states the three systems and sessions, the task order inside each continuous recording, that the folder `raw data` of the source archive was converted and the folder `statistical analyses` (processed outputs) was left out, the participant count from the publication, the run numbering kept from the source, the recorded sampling rates per system, and the NeuralReport summary.
+  - Corrected README sentences that said the source file names carry no subject or task labels and that 857 unassigned recordings were left out; the source names are BIDS-style and the 857 files are processed outputs.
+  - EPOC Flex sidecars: the two EMOTIV marker channels `MarkerValueInt` and `MARKER_HARDWARE` are now typed `TRIG` instead of `EEG` in the 19 `ses-EM` channels.tsv files; EEGChannelCount 34 -> 32 and TriggerChannelCount 0 -> 2 in the matching eeg.json files. No signal data changed.
+  - TaskDescription in the 57 eeg.json files: the publication year of the cited PeerJ article corrected from 2025 to 2026 (PeerJ 14:e20416).
+  - Version in dataset_description.json set to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
