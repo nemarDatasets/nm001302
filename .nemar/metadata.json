@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "(In review) Evaluating portable EEG: A comparison between two wireless systems (EPOC Flex and LiveAmp) and the wired BrainAmp system",
-  "description": "Raw scalp EEG from a within-subject comparison of three systems: the wired BrainProducts BrainAmp and the wireless EMOTIV EPOC Flex and BrainProducts LiveAmp. Nineteen participants each completed three sessions, one per system. Each session was a single continuous recording of five tasks in fixed order: SSVEP, active auditory oddball, passive auditory oddball, face perception and resting state. The dataset supports evaluating the quality of portable EEG against a laboratory-grade system.",
-  "methods_description": "Each participant was recorded in three sessions, one per EEG system (BrainAmp, EPOC Flex, LiveAmp), with 32 EEG channels per system. Sampling rates were 250 or 500 Hz for BrainAmp, 500 Hz for LiveAmp and 128 Hz for EPOC Flex. In each session the five tasks were performed in a fixed order within one continuous recording. Markers were stored in BrainVision marker files or EDF annotations. All participants gave written informed consent.",
+  "description": "Raw scalp EEG from a within-subject comparison of three systems: the wired BrainProducts BrainAmp and the wireless EMOTIV EPOC Flex and BrainProducts LiveAmp. Nineteen participants were each recorded in three sessions, one per system. Each session was a single continuous recording of five tasks: SSVEP, active and passive auditory oddball, face perception, and resting state. The dataset supports evaluation of portable EEG against a conventional laboratory system.",
+  "methods_description": "Each participant completed three sessions, one per EEG system (BrainAmp, EPOC Flex, LiveAmp). Each session was a continuous recording of five tasks in a fixed order: SSVEP, active auditory oddball, passive auditory oddball, face perception, and resting state. All systems used 32 EEG channels. Sampling rates were 250 or 500 Hz for BrainAmp, 500 Hz for LiveAmp, and 128 Hz for EPOC Flex. Events come from BrainVision marker files or EDF annotations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -90,5 +90,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a6ce340eb623b88e31c8fcc1b30843a1ae0682cd9b21d95d51b140d468ad1973"
+  "source_hash": "eaafb4f6edd7ea869a6119e1950b11c66887ac425ff8c326a107fdc9e9e95df3"
 }
